@@ -1,0 +1,28 @@
+@import './variables/index.scss';
+@import './fonts/index.scss';
+@import './mixins/index.scss';
+@import './modifiers/index.scss';
+@import './functions/index.scss';
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Instrument Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
